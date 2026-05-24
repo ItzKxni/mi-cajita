@@ -1,0 +1,48 @@
+.menu-container {
+    position: relative;
+}
+
+.menu-btn {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 20px;
+    padding: 5px 10px;
+    cursor: pointer;
+    box-shadow: none;
+}
+
+.menu {
+    position: absolute;
+    right: 0;
+    top: 40px;
+    width: 150px;
+    background: rgba(15, 15, 15, 0.763);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgb(40, 40, 40);
+    border-radius: 15px;
+    overflow: hidden;
+    z-index: 100;
+    animation: aparecerMenu 0.3s ease;
+}
+
+.menu button {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(35, 35, 35, 0.347);
+    border-radius: 0;
+    padding: 14px;
+    text-align: left;
+    box-shadow: none;
+}
+
+.menu button:hover {
+    background: rgba(255,255,255,0.05);
+}
+
+.menu .disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+

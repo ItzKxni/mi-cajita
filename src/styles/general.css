@@ -1,0 +1,111 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(rgb(0, 0, 0), rgb(12, 12, 12), rgb(17, 17, 17));
+    color: white;
+    min-height: 100vh;
+    margin: 0;
+      -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;               
+    user-select: none;
+
+    overflow-x: hidden;
+}
+
+/* Selección de texto unificada */
+::selection {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+}
+::-moz-selection {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+}
+
+
+
+input {
+    flex: 1; 
+    min-width: 0; 
+    padding: 10px 20px;
+    font-size: 18px;
+    background: linear-gradient(rgba(13, 13, 13, 0.5), rgb(13, 13, 13, 0.5), rgba(13, 13, 13, 0.5));
+    border: 1px rgb(44, 44, 44) solid;
+    color: white;
+    border-radius: 50px;
+    box-shadow: 0 0 10px rgb(0, 0, 0);
+}
+
+input:focus {
+    outline: none;
+    border-color: rgb(95, 95, 95);
+}
+
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+input[type="text"] {
+    -moz-appearance: textfield;
+}
+
+button {
+    background: linear-gradient(rgba(13, 13, 13, 0.5), rgb(13, 13, 13, 0.500), rgba(13, 13, 13, 0.500));
+    backdrop-filter: blur(20px);
+    border-radius: 15px;
+    border: 1px rgb(44, 44, 44) solid;
+    color: rgb(255, 255, 255);
+    padding: 10px 20px;
+    min-width: fit-content;
+    height: auto;           
+    max-height: none;
+    white-space: nowrap;
+    box-shadow: rgb(0, 0, 0) 0 0 10px;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.container {
+    max-width: 400px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+
+/* Acciones internas del modal */   
+.acciones {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    margin-top: 10px;
+}
+
+
+h1 {
+    text-align: center;
+}
+
+.lista, .cajaTotal {
+    background: linear-gradient(rgba(13, 13, 13, 0.5), rgb(13, 13, 13, 0.500), rgba(13, 13, 13, 0.500));
+    backdrop-filter: blur(20px);
+    border-radius: 15px;
+    border: 1px rgb(44, 44, 44) solid;
+    box-shadow: rgb(0, 0, 0) 0 0 10px;
+}
+
+
+
+.fecha {
+    margin-bottom: 12px;
+    padding-left: 5px;
+    font-size: 14px;
+    opacity: 0.6;
+    text-transform: capitalize;
+}

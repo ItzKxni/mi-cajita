@@ -1,0 +1,92 @@
+
+.lista {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    min-height: 600px;
+    max-height: 600px;
+    overflow-y: auto;
+    padding-right: 5px;
+    list-style: none;
+    padding-left: 0;
+    padding-bottom: 10px;
+}
+
+
+li {
+    padding: 20px 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.5s;
+    border-radius: 10px;
+    animation: aparecer 1s ease;
+}
+
+li span:last-child {
+    opacity: 0.6;
+    font-size: 14px;
+}
+
+li:hover {
+    background-color: rgba(255, 255, 255, 0.03);
+    transition: 0.5s;
+}
+
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+
+.monto-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.categoria-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  opacity: 0.7;
+}
+
+.categoria-item svg {
+  width: 14px;
+  height: 14px;
+}
+
+
+
+
+/* Unificación de Barras de Desplazamiento (Lista y Textarea) */
+.lista, .modal textarea {
+    scrollbar-width: thin;
+    scrollbar-color: rgb(60, 60, 60) transparent;
+}
+
+.lista::-webkit-scrollbar, .modal textarea::-webkit-scrollbar {
+    width: 8px; 
+}
+
+.lista::-webkit-scrollbar-track, .modal textarea::-webkit-scrollbar-track {
+    background: rgba(44, 44, 44, 0.2);
+    border-radius: 10px;
+    margin: 5px; 
+}
+
+.lista::-webkit-scrollbar-thumb, .modal textarea::-webkit-scrollbar-thumb {
+    background: rgb(60, 60, 60); 
+    border-radius: 10px;
+    border: 1px solid rgba(13, 13, 13, 0.5); 
+}
+
+.lista::-webkit-scrollbar-thumb:hover, .modal textarea::-webkit-scrollbar-thumb:hover {
+    background: rgb(80, 80, 80); 
+}
+
+

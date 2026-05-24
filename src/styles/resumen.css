@@ -1,0 +1,41 @@
+
+.cajaTotal {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;            
+    padding: 15px 20px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.cajaTotal span {
+    font-size: 16px;
+    opacity: 0.8;
+}
+
+.cajaTotal h2 {
+    font-size: 18px;
+    margin: 0;
+}
+
+
+/* Resumen de caja */
+
+.resumen-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 14px 0;
+
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.resumen-item span {
+    opacity: 0.7;
+}
+
+.resumen-item strong {
+    font-size: 16px;
+}
+

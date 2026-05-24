@@ -1,0 +1,251 @@
+@media (max-width: 381px) {
+
+    .container {
+
+        padding: 25px;
+    }
+    .lista {
+        min-height: 320px;
+        max-height: 320px;
+    }
+
+
+    .btn-agregar {
+        font-size: 12px;
+        width: 100px;
+        min-width: 100px;
+    }
+
+    input {
+
+        font-size: 14px;
+    }
+
+    .btn-categoria button {
+        width: 35px;
+        min-width: 40px;
+        height: 40px;
+
+        font-size: 12px;
+        margin-right: -2px;
+    }
+
+    .btn-cerrarCaja {
+        font-size: 14px;
+    }
+
+
+    .btn-secundario {
+        font-size: 12px;
+    }
+
+    .categoria-item {
+        font-size: 11px;
+    
+    }
+
+
+    li {
+        padding: 15px 10px;
+    }
+
+    .cajaTotal span {
+        font-size: 14px;
+    }
+
+    .cajaTotal h2 {
+        font-size: 14px;
+    }
+
+
+    .historial-detalle {
+        max-height: 65vh;
+        width: 80%;
+        max-width: 320px;
+
+    }
+
+    .historial-detalle .lista {
+        max-height: 150px;
+    }
+
+    .historial-detalle .resumen-item {
+        padding: 10px 8px;
+    }
+
+    .historial-detalle .resumen-item strong {
+        font-size: 14px;
+    }
+
+    .historial-detalle .resumen-item span {
+        font-size: 14px;
+    }
+    
+    .historial-modal {
+        width: 80%;
+        max-width: 320px;
+    }
+    
+    .historial-card {
+        padding: 14px;
+    }
+
+    .historial-card .historial-header {
+        margin-bottom: 12px;
+    }
+
+    .historial-total {
+        font-size: 16px;
+    }
+
+    .historial-card .historial-header h3 {
+        font-size: 12px;
+    }
+
+    .historial-modal span {
+        font-size: 10px;
+    }
+
+    .modal {
+        width: 80%;
+        max-width: 280px;
+    }
+
+    .modal span {
+        font-size: 12px;
+    }
+
+    .modal strong {
+        font-size: 14px;
+    }
+
+    .modal p {
+        font-size: 13px;
+    }
+}
+
+
+@media (max-width: 720px) {
+
+    .container {
+
+        padding: 20px;
+    }
+    .lista {
+        min-height: 500px;
+        max-height: 500px;
+    }
+
+
+    .btn-agregar {
+        font-size: 14px;
+        width: 110px;
+        min-width: 110px;
+    }
+
+    input {
+
+    }
+
+    .btn-categoria button {
+        width: 35px;
+        min-width: 40px;
+        height: 40px;
+
+        font-size: 12px;
+        margin-right: -2px;
+    }
+
+    .btn-cerrarCaja {
+        font-size: 14px;
+    }
+
+
+    .btn-secundario {
+        font-size: 14px;
+    }
+
+    .categoria-item {
+        font-size: 11px;
+    
+    }
+
+
+    li {
+        padding: 20px 14px;
+    }
+
+    .cajaTotal span {
+        font-size: 14px;
+    }
+
+    .cajaTotal h2 {
+        font-size: 14px;
+    }
+
+
+    .historial-detalle {
+        max-height: 65vh;
+        width: 80%;
+        max-width: 320px;
+
+    }
+
+    .historial-detalle .lista {
+        max-height: 150px;
+    }
+
+    .historial-detalle .resumen-item {
+        padding: 10px 8px;
+    }
+
+    .historial-detalle .resumen-item strong {
+        font-size: 14px;
+    }
+
+    .historial-detalle .resumen-item span {
+        font-size: 14px;
+    }
+    
+    .historial-modal.modal {
+        width: 90%;
+        max-width: 340px;
+    }
+    
+    .historial-card {
+        padding: 16px 12px;
+    }
+
+    .historial-card .historial-header {
+        margin-bottom: 12px;
+    }
+
+    .historial-total {
+        font-size: 16px;
+    }
+
+    .historial-card .historial-header h3 {
+        font-size: 12px;
+    }
+
+    .historial-modal span {
+        font-size: 10px;
+    }
+
+    .modal {
+        width: 80%;
+        max-width: 280px;
+    }
+
+    .modal span {
+        font-size: 14px;
+    }
+
+    .modal strong {
+        font-size: 14px;
+    }
+
+    .modal p {
+        font-size: 14px;
+    }
+}

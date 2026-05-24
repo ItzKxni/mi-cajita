@@ -1,0 +1,27 @@
+
+input {
+    flex: 1; 
+    min-width: 0; 
+    padding: 10px 20px;
+    font-size: 18px;
+    background: linear-gradient(rgba(13, 13, 13, 0.5), rgb(13, 13, 13, 0.5), rgba(13, 13, 13, 0.5));
+    border: 1px rgb(44, 44, 44) solid;
+    color: white;
+    border-radius: 50px;
+    box-shadow: 0 0 10px rgb(0, 0, 0);
+}
+
+input:focus {
+    outline: none;
+    border-color: rgb(95, 95, 95);
+}
+
+/* Ocultar flechas nativas en inputs numéricos */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+input[type="text"] {
+    -moz-appearance: textfield;
+}

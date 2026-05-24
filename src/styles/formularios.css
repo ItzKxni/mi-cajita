@@ -1,0 +1,75 @@
+
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    width: 100%;
+}
+
+.btn-agregar {
+    width: 125px;
+    min-width: 125px;
+    font-size: 15px;
+    padding: 10px;
+}
+
+
+.btn-categoria {
+    display: flex;
+    gap: 6px;
+}
+
+.btn-categoria button {
+    width: 45px;
+    min-width: 45px;
+    height: 45px;
+
+    padding: 0;
+
+    border-radius: 12px;
+
+    font-size: 15px;
+    font-weight: bold;
+    opacity: 0.3;
+
+    transition: 0.2s ease;
+}
+
+.btn-categoria button:hover {
+    background: rgba(255,255,255,0.08);
+}
+
+
+.categoria-activa {
+    opacity: 1 !important;
+    border-color: #ffffff;
+}
+
+.monto-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.categoria-item {
+    font-size: 13px;
+    opacity: 0.35;
+    font-weight: bold;
+}
+
+
+
+.btn-secundario {
+    opacity: 0.85;
+}
+
+.acciones {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.acciones button {
+    flex: 1;
+}
