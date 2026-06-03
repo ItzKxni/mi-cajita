@@ -42,13 +42,13 @@ function App() {
 
   const [datosCargados, setDatosCargados] = useState(false);
 
-  // 🧠 FUNCION MÁGICA (ESTO REEMPLAZA TODO EL pushState)
+
   const openModal = (setter) => {
     window.history.pushState({ modal: true }, "");
     setter(true);
   };
 
-  // 📥 CARGAR DATOS
+
   useEffect(() => {
     const dataCaja = localStorage.getItem("caja");
     const dataHistorial = localStorage.getItem("historialCajas");
@@ -65,7 +65,6 @@ function App() {
     setDatosCargados(true);
   }, []);
 
-  // 💾 GUARDAR
   useEffect(() => {
     if (!datosCargados) return;
     localStorage.setItem("caja", JSON.stringify(items));
@@ -76,7 +75,6 @@ function App() {
     localStorage.setItem("historialCajas", JSON.stringify(historial));
   }, [historial, datosCargados]);
 
-  // 📱 BOTÓN ATRÁS (ÚNICO CONTROL)
   useEffect(() => {
     const handleBackButton = () => {
       if (modalEditar) return cerrarModalEditar();
@@ -104,11 +102,9 @@ function App() {
     modalReiniciar,
   ]);
 
-  // 🔢 FORMATEO
   const formatearNumero = (numero) =>
     Number(numero).toLocaleString("es-AR");
 
-  // ➕ ITEMS
   const guardarMonto = () => {
     if (!montoInput) return;
     setMontoFijo(Number(montoInput));
@@ -144,7 +140,6 @@ function App() {
     localStorage.removeItem("caja");
   };
 
-  // 🧾 CERRAR CAJA
   const cerrarCaja = () => {
     const nuevaCaja = {
       id: Date.now(),
@@ -219,7 +214,6 @@ function App() {
     }, 300);
   };
 
-  // 💰 TOTALES
   const total = items.reduce((acc, item) => acc + item.monto, 0);
 
   const totalEfectivo = items
